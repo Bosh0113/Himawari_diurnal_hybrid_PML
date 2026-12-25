@@ -4,7 +4,7 @@ Estimate gross primary production (GPP) and evapotranspiration (ET) for a terres
 
 ## Quick start
 
-From the repository root, install the package with Python 3.11 or newer. The examples run on CPU.
+From the repository root, install the package with Python 3.11 or newer. The quick start runs on CPU. Model training and prediction with fitted weights also support NVIDIA GPUs through CUDA.
 
 ```bash
 python -m venv .venv
@@ -21,6 +21,10 @@ python examples/synthetic_prediction.py --forcing-output runs/weather.csv
 python examples/predict_site.py runs/weather.csv runs/demo runs/fluxes.csv \
   --fold 0 --seeds 20261117 --pft GRA --latitude 35 --longitude 135 --utc-offset 9
 ```
+
+### Run on an NVIDIA GPU
+
+Use a CUDA-enabled PyTorch installation. To check that Python can see the GPU, run `python -c "import torch; print(torch.cuda.is_available())"`. When it prints `True`, add `--device cuda` to the `train_synthetic.py` and `predict_site.py` commands above. The standalone `synthetic_prediction.py` example uses CPU. For training with your own station observations, `python -m h0_pml.training` defaults to CUDA.
 
 ## Use your own data
 
