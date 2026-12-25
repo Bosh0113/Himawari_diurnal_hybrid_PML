@@ -1,4 +1,4 @@
-# Himawari_hourly_hybrid_PML
+# Himawari_diurnal_hybrid_PML
 
 Estimate gross primary production (GPP) and evapotranspiration (ET) for a terrestrial site or grid cell at **30-minute resolution**. This PyTorch model combines Himawari AHI land surface temperature, meteorology and satellite vegetation data with a Penman–Monteith–Leuning (PML) model. It returns GPP, ET, total latent heat flux (LE), and separate canopy, soil and interception contributions to LE.
 
