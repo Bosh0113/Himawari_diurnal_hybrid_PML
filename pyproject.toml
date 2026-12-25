@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "h0-pml"
+version = "0.1.0"
+description = "Half-hourly terrestrial GPP and evapotranspiration with a learned PML process model"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "GPL-2.0-only"
+license-files = ["LICENSE", "licenses/*.txt"]
+dependencies = ["numpy>=1.26", "pandas>=2.2", "torch>=2.6"]
+
+[project.optional-dependencies]
+archive = ["zstandard>=0.22"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+h0_pml = ["resources/*.json", "resources/*.csv"]

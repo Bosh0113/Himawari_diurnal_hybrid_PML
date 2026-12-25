@@ -1,0 +1,131 @@
+{
+  "period_local": [
+    "2020-06-01",
+    "2020-06-14"
+  ],
+  "warmup_days": 90,
+  "folds": [
+    {
+      "fold": 0,
+      "pft": "CRO",
+      "intervals": 672,
+      "finite_LE": 653,
+      "rainy_intervals": 130
+    },
+    {
+      "fold": 1,
+      "pft": "DBF",
+      "intervals": 672,
+      "finite_LE": 672,
+      "rainy_intervals": 128
+    },
+    {
+      "fold": 2,
+      "pft": "EBF",
+      "intervals": 672,
+      "finite_LE": 672,
+      "rainy_intervals": 80
+    },
+    {
+      "fold": 3,
+      "pft": "DNF",
+      "intervals": 672,
+      "finite_LE": 631,
+      "rainy_intervals": 150
+    },
+    {
+      "fold": 4,
+      "pft": "ENF",
+      "intervals": 672,
+      "finite_LE": 672,
+      "rainy_intervals": 70
+    },
+    {
+      "fold": 5,
+      "pft": "GRA",
+      "intervals": 672,
+      "finite_LE": 672,
+      "rainy_intervals": 84
+    },
+    {
+      "fold": 6,
+      "pft": "MF",
+      "intervals": 672,
+      "finite_LE": 672,
+      "rainy_intervals": 176
+    },
+    {
+      "fold": 7,
+      "pft": "SAV",
+      "intervals": 672,
+      "finite_LE": 672,
+      "rainy_intervals": 86
+    },
+    {
+      "fold": 8,
+      "pft": "SHR",
+      "intervals": 672,
+      "finite_LE": 672,
+      "rainy_intervals": 20
+    },
+    {
+      "fold": 9,
+      "pft": "WET",
+      "intervals": 672,
+      "finite_LE": 658,
+      "rainy_intervals": 200
+    }
+  ],
+  "device": "NVIDIA GeForce RTX 5090",
+  "torch": "2.14.1+cu130",
+  "variables": {
+    "GPP": {
+      "count": 6646,
+      "max_absolute_difference": 9.139378865707926e-06,
+      "mean_absolute_difference": 6.185947491534279e-08,
+      "absolute_tolerance": 0.0002
+    },
+    "LE": {
+      "count": 6646,
+      "max_absolute_difference": 5.0862630246228946e-05,
+      "mean_absolute_difference": 1.3914571119703994e-06,
+      "absolute_tolerance": 0.002
+    },
+    "LEc": {
+      "count": 6646,
+      "max_absolute_difference": 5.086263020359638e-05,
+      "mean_absolute_difference": 6.066146094384031e-07,
+      "absolute_tolerance": 0.002
+    },
+    "LEs": {
+      "count": 6646,
+      "max_absolute_difference": 4.3233235686557236e-05,
+      "mean_absolute_difference": 7.651191062694979e-07,
+      "absolute_tolerance": 0.002
+    },
+    "LEi": {
+      "count": 6646,
+      "max_absolute_difference": 1.6673560821800493e-05,
+      "mean_absolute_difference": 1.2452722972039315e-07,
+      "absolute_tolerance": 0.002
+    },
+    "Ghat": {
+      "count": 6720,
+      "max_absolute_difference": 7.62939453125e-06,
+      "mean_absolute_difference": 1.4357692894658871e-06,
+      "absolute_tolerance": 0.002
+    },
+    "ET_mm_30min": {
+      "count": 6646,
+      "max_absolute_difference": 3.7365765592767275e-08,
+      "mean_absolute_difference": 1.0198285377159685e-09,
+      "absolute_tolerance": 2e-06
+    },
+    "fVPD": {
+      "count": 6646,
+      "max_absolute_difference": 5.960464477539063e-08,
+      "mean_absolute_difference": 7.473749218390616e-10,
+      "absolute_tolerance": 5e-06
+    }
+  }
+}
